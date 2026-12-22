@@ -143,7 +143,7 @@
     {
       "code": "4飒飒",
       "uses": 0,
-      "maxUses": 1,
+      "maxUses": 0,
       "grid": [
         {
           "id": 30,
@@ -280,7 +280,7 @@
     {
       "code": "7小炮",
       "uses": 0,
-      "maxUses": 2,
+      "maxUses": 0,
       "grid": [
         {
           "id": 3,
@@ -353,7 +353,7 @@
     {
       "code": "9悠然",
       "uses": 0,
-      "maxUses": 1,
+      "maxUses": 0,
       "grid": [
         {
           "id": 50,
@@ -1124,5 +1124,6 @@
       "name": "官宣9折卡（22222灵石）",
       "quality": 7
     }
-  ]
+  ],
+  "refreshCount": 0
 }
