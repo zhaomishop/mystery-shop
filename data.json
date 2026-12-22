@@ -279,12 +279,67 @@
     },
     {
       "code": "7小炮",
-      "uses": 2,
+      "uses": 1,
       "maxUses": 2,
-      "grid": [],
-      "refreshCount": 0,
-      "refreshTime": 0,
-      "opened": false
+      "grid": [
+        {
+          "id": 4,
+          "icon": "💎",
+          "name": "文豪双倍卡*5（1999灵石）",
+          "quality": 4
+        },
+        {
+          "id": 14,
+          "icon": "🎀",
+          "name": "粉钻*5（4888灵石）",
+          "quality": 2
+        },
+        {
+          "id": 35,
+          "icon": "💎",
+          "name": "文豪双倍卡*5（1999灵石）",
+          "quality": 4
+        },
+        {
+          "id": 7,
+          "icon": "🔮",
+          "name": "二字前缀 30天（13888灵石）",
+          "quality": 7
+        },
+        {
+          "id": 27,
+          "icon": "💎",
+          "name": "文豪双倍卡*5（1999灵石）",
+          "quality": 4
+        },
+        {
+          "id": 26,
+          "icon": "💎",
+          "name": "文豪双倍卡*5（1999灵石）",
+          "quality": 4
+        },
+        {
+          "id": 103,
+          "icon": "🎁",
+          "name": "灵石200（免费）",
+          "quality": 1
+        },
+        {
+          "id": 27,
+          "icon": "💎",
+          "name": "文豪双倍卡*5（1999灵石）",
+          "quality": 4
+        },
+        {
+          "id": 20,
+          "icon": "🍀",
+          "name": "粉钻*10（8888灵石）",
+          "quality": 3
+        }
+      ],
+      "refreshCount": 1,
+      "refreshTime": 1797938272714,
+      "opened": true
     },
     {
       "code": "8知秋",
