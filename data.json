@@ -79,7 +79,7 @@
     {
       "code": "3悬溺",
       "uses": 1,
-      "maxUses": 2,
+      "maxUses": 1,
       "grid": [
         {
           "id": 77,
@@ -850,5 +850,6 @@
       "name": "官宣9折卡（22222灵石）",
       "quality": 7
     }
-  ]
+  ],
+  "refreshCount": 0
 }
