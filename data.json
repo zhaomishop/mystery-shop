@@ -6,7 +6,7 @@
     {
       "code": "1星野",
       "uses": 0,
-      "maxUses": 3,
+      "maxUses": 0,
       "grid": [
         {
           "id": 50,
@@ -777,5 +777,6 @@
       "name": "官宣9折卡（22222灵石）",
       "quality": 7
     }
-  ]
+  ],
+  "refreshCount": 0
 }
