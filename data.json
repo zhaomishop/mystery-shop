@@ -272,6 +272,11 @@
       "code": "6被窝",
       "uses": 2,
       "maxUses": 2
+    },
+    {
+      "code": "7小炮",
+      "uses": 0,
+      "maxUses": 0
     }
   ],
   "prizes": [
