@@ -14,8 +14,8 @@
     },
     {
       "code": "2熱爱",
-      "uses": 0,
-      "maxUses": 3,
+      "uses": 4,
+      "maxUses": 4,
       "grid": [
         {
           "id": 27,
@@ -786,5 +786,6 @@
       "name": "官宣9折卡（22222灵石）",
       "quality": 7
     }
-  ]
+  ],
+  "refreshCount": 0
 }
