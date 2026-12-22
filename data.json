@@ -270,12 +270,67 @@
     },
     {
       "code": "6被窝",
-      "uses": 2,
+      "uses": 1,
       "maxUses": 2,
-      "grid": [],
-      "refreshCount": 0,
-      "refreshTime": 0,
-      "opened": false
+      "grid": [
+        {
+          "id": 29,
+          "icon": "🌟",
+          "name": "月光宝盒*2（3000灵石）",
+          "quality": 5
+        },
+        {
+          "id": 16,
+          "icon": "🎀",
+          "name": "粉钻*5（4888灵石）",
+          "quality": 2
+        },
+        {
+          "id": 35,
+          "icon": "💎",
+          "name": "文豪双倍卡*5（1999灵石）",
+          "quality": 4
+        },
+        {
+          "id": 4,
+          "icon": "💎",
+          "name": "文豪双倍卡*5（1999灵石）",
+          "quality": 4
+        },
+        {
+          "id": 16,
+          "icon": "🎀",
+          "name": "粉钻*5（4888灵石）",
+          "quality": 2
+        },
+        {
+          "id": 2,
+          "icon": "🎀",
+          "name": "粉钻*5（4888灵石）",
+          "quality": 2
+        },
+        {
+          "id": 27,
+          "icon": "💎",
+          "name": "文豪双倍卡*5（1999灵石）",
+          "quality": 4
+        },
+        {
+          "id": 98,
+          "icon": "🎁",
+          "name": "公K双倍卡*1（300灵石）",
+          "quality": 1
+        },
+        {
+          "id": 19,
+          "icon": "🎀",
+          "name": "粉钻*5（4888灵石）",
+          "quality": 2
+        }
+      ],
+      "refreshCount": 1,
+      "refreshTime": 1797938756526,
+      "opened": true
     },
     {
       "code": "7小炮",
@@ -417,7 +472,11 @@
     {
       "code": "10端端",
       "uses": 1,
-      "maxUses": 1
+      "maxUses": 1,
+      "grid": [],
+      "refreshCount": 0,
+      "refreshTime": 0,
+      "opened": false
     }
   ],
   "prizes": [
@@ -1129,6 +1188,5 @@
       "name": "官宣9折卡（22222灵石）",
       "quality": 7
     }
-  ],
-  "refreshCount": 0
+  ]
 }
