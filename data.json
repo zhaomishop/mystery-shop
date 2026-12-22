@@ -5,8 +5,8 @@
   "refreshCodes": [
     {
       "code": "1星野",
-      "uses": 0,
-      "maxUses": 0,
+      "uses": 3,
+      "maxUses": 3,
       "grid": [
         {
           "id": 41,
