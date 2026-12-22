@@ -14,14 +14,14 @@
     },
     {
       "code": "3熱爱",
-      "uses": 3,
+      "uses": 2,
       "maxUses": 4,
       "grid": [
         {
-          "id": 36,
-          "icon": "🔮",
-          "name": "六字前缀卡30天（38888灵石）",
-          "quality": 7
+          "id": 31,
+          "icon": "🌟",
+          "name": "月光宝盒*2（3000灵石）",
+          "quality": 5
         },
         {
           "id": 7,
@@ -30,50 +30,50 @@
           "quality": 7
         },
         {
+          "id": 41,
+          "icon": "👑",
+          "name": "月光宝盒*10（6666灵石）",
+          "quality": 8
+        },
+        {
+          "id": 99,
+          "icon": "🌟",
+          "name": "月光宝盒*2（3000灵石）",
+          "quality": 5
+        },
+        {
           "id": 31,
           "icon": "🌟",
           "name": "月光宝盒*2（3000灵石）",
           "quality": 5
         },
         {
-          "id": 2,
-          "icon": "🎀",
-          "name": "粉钻*5（4888灵石）",
-          "quality": 2
-        },
-        {
-          "id": 50,
+          "id": 3,
           "icon": "🍀",
           "name": "粉钻*10（8888灵石）",
           "quality": 3
         },
         {
-          "id": 50,
-          "icon": "🍀",
-          "name": "粉钻*10（8888灵石）",
-          "quality": 3
+          "id": 38,
+          "icon": "🔮",
+          "name": "基础自由马7天（16666灵石）",
+          "quality": 7
         },
         {
-          "id": 25,
+          "id": 51,
           "icon": "💎",
-          "name": "文豪双倍卡*5（1999灵石）",
+          "name": "文豪双倍卡*5（1888灵石）",
           "quality": 4
         },
         {
-          "id": 30,
-          "icon": "🌟",
-          "name": "月光宝盒*2（3000灵石）",
-          "quality": 5
-        },
-        {
-          "id": 40,
-          "icon": "👑",
-          "name": "基础自由马30天（55555灵石）",
-          "quality": 8
+          "id": 60,
+          "icon": "🌈",
+          "name": "bot冠名7日卡（150000灵石）",
+          "quality": 9
         }
       ],
-      "refreshCount": 4,
-      "refreshTime": 1797936250791,
+      "refreshCount": 5,
+      "refreshTime": 1797936259078,
       "opened": true
     }
   ],
