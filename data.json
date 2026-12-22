@@ -277,6 +277,11 @@
       "code": "7小炮",
       "uses": 2,
       "maxUses": 2
+    },
+    {
+      "code": "8知秋",
+      "uses": 1,
+      "maxUses": 1
     }
   ],
   "prizes": [
