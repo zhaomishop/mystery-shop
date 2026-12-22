@@ -13,7 +13,7 @@
       "opened": false
     },
     {
-      "code": "2月光熱爱",
+      "code": "2月光",
       "uses": 4,
       "maxUses": 4,
       "grid": [
@@ -271,7 +271,7 @@
     {
       "code": "6被窝",
       "uses": 0,
-      "maxUses": 2,
+      "maxUses": 0,
       "grid": [
         {
           "id": 38,
@@ -399,7 +399,7 @@
     {
       "code": "8知秋",
       "uses": 0,
-      "maxUses": 1,
+      "maxUses": 0,
       "grid": [
         {
           "id": 100,
@@ -527,7 +527,7 @@
     {
       "code": "10端端",
       "uses": 0,
-      "maxUses": 1,
+      "maxUses": 0,
       "grid": [
         {
           "id": 21,
@@ -1298,5 +1298,6 @@
       "name": "官宣9折卡（22222灵石）",
       "quality": 7
     }
-  ]
+  ],
+  "refreshCount": 0
 }
